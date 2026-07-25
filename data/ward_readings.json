@@ -1,0 +1,322 @@
+[
+  {
+    "reading_id": "R001",
+    "ward": "Ward-1",
+    "flow_litres": 118.0,
+    "valve_state": "OPEN",
+    "recorded_at": "2026-07-18T06:00:00",
+    "device_id": "ESP32-W1-01"
+  },
+  {
+    "reading_id": "R002",
+    "ward": "Ward-1",
+    "flow_litres": 132.2,
+    "valve_state": "OPEN",
+    "recorded_at": "2026-07-18T11:30:00",
+    "device_id": "ESP32-W1-01"
+  },
+  {
+    "reading_id": "R003",
+    "ward": "Ward-1",
+    "flow_litres": 116.8,
+    "valve_state": "OPEN",
+    "recorded_at": "2026-07-18T17:00:00",
+    "device_id": "ESP32-W1-01"
+  },
+  {
+    "reading_id": "R004",
+    "ward": "Ward-1",
+    "flow_litres": 131.0,
+    "valve_state": "OPEN",
+    "recorded_at": "2026-07-18T22:30:00",
+    "device_id": "ESP32-W1-01"
+  },
+  {
+    "reading_id": "R005",
+    "ward": "Ward-1",
+    "flow_litres": 115.6,
+    "valve_state": "OPEN",
+    "recorded_at": "2026-07-19T04:00:00",
+    "device_id": "ESP32-W1-01"
+  },
+  {
+    "reading_id": "R006",
+    "ward": "Ward-1",
+    "flow_litres": 129.8,
+    "valve_state": "OPEN",
+    "recorded_at": "2026-07-19T09:30:00",
+    "device_id": "ESP32-W1-01"
+  },
+  {
+    "reading_id": "R007",
+    "ward": "Ward-2",
+    "flow_litres": 92.1,
+    "valve_state": "OPEN",
+    "recorded_at": "2026-07-18T06:00:00",
+    "device_id": "ESP32-W2-01"
+  },
+  {
+    "reading_id": "R008",
+    "ward": "Ward-2",
+    "flow_litres": 103.6,
+    "valve_state": "OPEN",
+    "recorded_at": "2026-07-18T11:30:00",
+    "device_id": "ESP32-W2-01"
+  },
+  {
+    "reading_id": "R009",
+    "ward": "Ward-2",
+    "flow_litres": 91.2,
+    "valve_state": "OPEN",
+    "recorded_at": "2026-07-18T17:00:00",
+    "device_id": "ESP32-W2-01"
+  },
+  {
+    "reading_id": "R010",
+    "ward": "Ward-2",
+    "flow_litres": 102.6,
+    "valve_state": "OPEN",
+    "recorded_at": "2026-07-18T22:30:00",
+    "device_id": "ESP32-W2-01"
+  },
+  {
+    "reading_id": "R011",
+    "ward": "Ward-2",
+    "flow_litres": 90.2,
+    "valve_state": "OPEN",
+    "recorded_at": "2026-07-19T04:00:00",
+    "device_id": "ESP32-W2-01"
+  },
+  {
+    "reading_id": "R012",
+    "ward": "Ward-2",
+    "flow_litres": 101.7,
+    "valve_state": "OPEN",
+    "recorded_at": "2026-07-19T09:30:00",
+    "device_id": "ESP32-W2-01"
+  },
+  {
+    "reading_id": "R013",
+    "ward": "Ward-3",
+    "flow_litres": null,
+    "valve_state": "OPEN",
+    "recorded_at": "2026-07-18T06:00:00",
+    "device_id": "ESP32-W3-01"
+  },
+  {
+    "reading_id": "R014",
+    "ward": "Ward-3",
+    "flow_litres": 137.8,
+    "valve_state": "OPEN",
+    "recorded_at": "2026-07-18T11:30:00",
+    "device_id": "ESP32-W3-01"
+  },
+  {
+    "reading_id": "R015",
+    "ward": "Ward-3",
+    "flow_litres": 120.9,
+    "valve_state": "OPEN",
+    "recorded_at": "2026-07-18T17:00:00",
+    "device_id": "ESP32-W3-01"
+  },
+  {
+    "reading_id": "R016",
+    "ward": "Ward-3",
+    "flow_litres": 136.5,
+    "valve_state": "OPEN",
+    "recorded_at": "2026-07-18T22:30:00",
+    "device_id": "ESP32-W3-01"
+  },
+  {
+    "reading_id": "R017",
+    "ward": "Ward-3",
+    "flow_litres": 119.6,
+    "valve_state": "OPEN",
+    "recorded_at": "2026-07-19T04:00:00",
+    "device_id": "ESP32-W3-01"
+  },
+  {
+    "reading_id": "R018",
+    "ward": "Ward-3",
+    "flow_litres": 135.2,
+    "valve_state": "OPEN",
+    "recorded_at": "2026-07-19T09:30:00",
+    "device_id": "ESP32-W3-01"
+  },
+  {
+    "reading_id": "R019",
+    "ward": "Ward-4",
+    "flow_litres": 38.2,
+    "valve_state": "OPEN",
+    "recorded_at": "2026-07-18T06:00:00",
+    "device_id": "ESP32-W4-01"
+  },
+  {
+    "reading_id": "R020",
+    "ward": "Ward-4",
+    "flow_litres": 43.3,
+    "valve_state": "OPEN",
+    "recorded_at": "2026-07-18T11:30:00",
+    "device_id": "ESP32-W4-01"
+  },
+  {
+    "reading_id": "R021",
+    "ward": "Ward-4",
+    "flow_litres": 37.8,
+    "valve_state": "OPEN",
+    "recorded_at": "2026-07-18T17:00:00",
+    "device_id": "ESP32-W4-01"
+  },
+  {
+    "reading_id": "R022",
+    "ward": "Ward-4",
+    "flow_litres": 4820.0,
+    "valve_state": "OPEN",
+    "recorded_at": "2026-07-18T22:30:00",
+    "device_id": "ESP32-W4-01"
+  },
+  {
+    "reading_id": "R023",
+    "ward": "Ward-4",
+    "flow_litres": 37.4,
+    "valve_state": "OPEN",
+    "recorded_at": "2026-07-19T04:00:00",
+    "device_id": "ESP32-W4-01"
+  },
+  {
+    "reading_id": "R024",
+    "ward": "Ward-4",
+    "flow_litres": 42.4,
+    "valve_state": "OPEN",
+    "recorded_at": "2026-07-19T09:30:00",
+    "device_id": "ESP32-W4-01"
+  },
+  {
+    "reading_id": "R025",
+    "ward": "Ward-5",
+    "flow_litres": 77.4,
+    "valve_state": "OPEN",
+    "recorded_at": "2026-07-18T06:00:00",
+    "device_id": "ESP32-W5-01"
+  },
+  {
+    "reading_id": "R026",
+    "ward": "Ward-5",
+    "flow_litres": 88.0,
+    "valve_state": "OPEN",
+    "recorded_at": "2026-07-18T11:30:00",
+    "device_id": "ESP32-W5-01"
+  },
+  {
+    "reading_id": "R027",
+    "ward": "Ward-5",
+    "flow_litres": 98.6,
+    "valve_state": "OPEN",
+    "recorded_at": "2026-07-18T17:00:00",
+    "device_id": "ESP32-W5-01"
+  },
+  {
+    "reading_id": "R028",
+    "ward": "Ward-5",
+    "flow_litres": 87.1,
+    "valve_state": "OPEN",
+    "recorded_at": "2026-07-18T22:30:00",
+    "device_id": "ESP32-W5-01"
+  },
+  {
+    "reading_id": "R029",
+    "ward": "Ward-5",
+    "flow_litres": 97.7,
+    "valve_state": "OPEN",
+    "recorded_at": "2026-07-19T04:00:00",
+    "device_id": "ESP32-W5-01"
+  },
+  {
+    "reading_id": "R030",
+    "ward": "Ward-5",
+    "flow_litres": 86.2,
+    "valve_state": "OPEN",
+    "recorded_at": "2026-07-19T09:30:00",
+    "device_id": "ESP32-W5-01"
+  },
+  {
+    "reading_id": "R031",
+    "ward": "Ward-4",
+    "flow_litres": 33.3,
+    "valve_state": "OPEN",
+    "recorded_at": "2026-07-21T06:00:00",
+    "device_id": "ESP32-W4-01"
+  },
+  {
+    "reading_id": "R032",
+    "ward": "Ward-4",
+    "flow_litres": 33.3,
+    "valve_state": "OPEN",
+    "recorded_at": "2026-07-21T11:30:00",
+    "device_id": "ESP32-W4-01"
+  },
+  {
+    "reading_id": "R033",
+    "ward": "Ward-4",
+    "flow_litres": 33.3,
+    "valve_state": "OPEN",
+    "recorded_at": "2026-07-21T17:00:00",
+    "device_id": "ESP32-W4-01"
+  },
+  {
+    "reading_id": "R034",
+    "ward": "Ward-6",
+    "flow_litres": 49.0,
+    "valve_state": "OPEN",
+    "recorded_at": "2026-07-18T22:30:00",
+    "device_id": "ESP32-W6-01"
+  },
+  {
+    "reading_id": "R035",
+    "ward": "Ward-6",
+    "flow_litres": 55.1,
+    "valve_state": "OPEN",
+    "recorded_at": "2026-07-19T04:00:00",
+    "device_id": "ESP32-W6-01"
+  },
+  {
+    "reading_id": "R036",
+    "ward": "Ward-6",
+    "flow_litres": 48.4,
+    "valve_state": "OPEN",
+    "recorded_at": "2026-07-19T09:30:00",
+    "device_id": "ESP32-W6-01"
+  },
+  {
+    "reading_id": "R037",
+    "ward": "Ward-1",
+    "flow_litres": 118,
+    "valve_state": "OPEN",
+    "recorded_at": "2026-07-27T06:00:00",
+    "device_id": "ESP32-W1-01"
+  },
+  {
+    "reading_id": "R038",
+    "ward": "Ward-2",
+    "flow_litres": 95,
+    "valve_state": "OPEN",
+    "recorded_at": "2026-07-27T12:00:00",
+    "device_id": "ESP32-W2-01"
+  },
+  {
+    "reading_id": "R039",
+    "ward": "Ward-3",
+    "flow_litres": 130,
+    "valve_state": "OPEN",
+    "recorded_at": "2026-07-27T18:00:00",
+    "device_id": "ESP32-W3-01"
+  },
+  {
+    "reading_id": "R040",
+    "ward": "Ward-4",
+    "flow_litres": 42,
+    "valve_state": "OPEN",
+    "recorded_at": "2026-07-28T00:00:00",
+    "device_id": "ESP32-W4-01"
+  }
+]
