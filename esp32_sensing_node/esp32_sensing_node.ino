@@ -39,6 +39,14 @@ const char* WARD_ID   = "Ward-4";
 const char* DEVICE_ID = "ESP32-W4-01";
 int readingCounter = 1;
 
+// ---- LEVEL 2 - CHANGE 2: sustained-alarm state ----
+// A single odd reading must NOT trigger the alarm. The condition
+// (flow below threshold) must hold for several readings IN A ROW
+// before we report an alarm.
+const float LOW_FLOW_THRESHOLD_LPM = 5.0;   // below this = ward is basically not receiving water
+const int   ALARM_CONFIRM_COUNT    = 3;     // must see this many consecutive low readings
+int lowFlowStreak = 0;                      // how many consecutive readings have been low
+
 void setup() {
   Serial.begin(115200);
   pinMode(VALVE_PIN, INPUT_PULLUP);
@@ -89,24 +97,47 @@ void loop() {
     smoothIndex = (smoothIndex + 1) % SMOOTH_WINDOW;
     samplesTaken++;
 
-    float flowLitresPerReading = round(smoothedAverage() * 10.0) / 10.0;
+    // ---- LEVEL 2 - CHANGE 1 ----
+    // smoothedAverage() was ALREADY being calculated before, but it was only
+    // ever used internally to build flowLitresPerReading -- it was never
+    // printed on its own. Now we print it directly, in L/min, so you can
+    // watch this exact internal number follow the potentiometer live.
+    float smoothedFlowLpm = round(smoothedAverage() * 10.0) / 10.0;
+
+    float flowLitresPerReading = smoothedFlowLpm;
     // Convert L/min reading to litres delivered in this 3s interval,
     // scaled up to look like the ~5.5hr interval in the sample dataset,
     // purely so the numbers are comparable to ward_readings.json:
     float scaledLitres = round((flowLitresPerReading * 5.5) * 10.0) / 10.0;
 
+    // ---- LEVEL 2 - CHANGE 2 ----
+    // Count consecutive low-flow readings instead of alarming on just one.
+    if (smoothedFlowLpm < LOW_FLOW_THRESHOLD_LPM) {
+      lowFlowStreak++;
+    } else {
+      lowFlowStreak = 0;   // any normal reading resets the streak immediately
+    }
+    bool alarmActive = (lowFlowStreak >= ALARM_CONFIRM_COUNT);
+
     char idBuf[8];
     sprintf(idBuf, "SIM%03d", readingCounter++);
 
-    // Print as JSON matching the dataset schema exactly
+    // Print as JSON matching the dataset schema, plus the two new fields
     Serial.print("{");
     Serial.print("\"reading_id\":\""); Serial.print(idBuf); Serial.print("\",");
     Serial.print("\"ward\":\""); Serial.print(WARD_ID); Serial.print("\",");
     Serial.print("\"flow_litres\":"); Serial.print(scaledLitres); Serial.print(",");
+    Serial.print("\"smoothed_flow_lpm\":"); Serial.print(smoothedFlowLpm); Serial.print(","); // CHANGE 1
     Serial.print("\"valve_state\":\""); Serial.print(valveOpen ? "OPEN" : "CLOSED"); Serial.print("\",");
+    Serial.print("\"low_flow_streak\":"); Serial.print(lowFlowStreak); Serial.print(","); // CHANGE 2
+    Serial.print("\"alarm\":"); Serial.print(alarmActive ? "true" : "false"); Serial.print(","); // CHANGE 2
     Serial.print("\"recorded_at_ms\":"); Serial.print(now); Serial.print(",");
     Serial.print("\"device_id\":\""); Serial.print(DEVICE_ID); Serial.print("\"");
     Serial.println("}");
+
+    if (alarmActive) {
+      Serial.println(">>> ALARM: low flow has been sustained for 3+ readings in a row! <<<");
+    }
   }
 
   // Because we never call delay(), you could add more non-blocking tasks
